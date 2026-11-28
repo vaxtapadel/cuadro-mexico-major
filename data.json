@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T00:18:37-06:00",
+ "updated": "2026-11-28T16:03:33-06:00",
  "draws": {
   "m": {
    "status": "Semifinales · Sábado 28 nov",
@@ -134,7 +134,7 @@
        "a": "Tapia / Coello",
        "sa": 1,
        "court": "Estadio",
-       "time": "16:00"
+       "time": "Comienza pronto"
       },
       {
        "a": "Libaak / Alfonso",
@@ -142,7 +142,7 @@
        "b": "Jofre / Esbrí",
        "sb": 12,
        "court": "Estadio",
-       "time": "2º turno"
+       "time": "Comienza pronto"
       }
      ]
     },
@@ -465,7 +465,7 @@
        "a": "Brea / Triay",
        "sa": 1,
        "court": "Estadio",
-       "time": "16:00"
+       "time": "Comienza pronto"
       },
       {
        "b": "Josemaría / González",
@@ -473,7 +473,7 @@
        "a": "Sánchez / Ustero",
        "sa": 3,
        "court": "Estadio",
-       "time": "2º turno"
+       "time": "Comienza pronto"
       }
      ]
     },
