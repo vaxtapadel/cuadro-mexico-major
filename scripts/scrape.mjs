@@ -4,9 +4,9 @@
 import fs from 'node:fs';
 
 const URL = 'https://premierpadel.com/es/tournaments-detail/mexico-major';
-const DAYS = ['26', '27', '28', '29'];
+const DAYS = ['26', '27', '28', '29', '30', '01'];
 const GENDERS = { m: 'MASCULINO', w: 'FEMENINO' };
-const LAST_DAY = new Date('2026-12-01T06:00:00Z'); // 1 dic 00:00 hora de México
+const LAST_DAY = new Date('2026-12-02T06:00:00Z'); // 2 dic 00:00 hora de México (final movida al lunes 30 por lluvia)
 
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 
@@ -99,7 +99,7 @@ async function fetchTexts() {
           const els = [...document.querySelectorAll('button,div,span,a')].filter(e => e.children.length <= 3 && re.test((e.innerText || '').trim()));
           const t = els[els.length - 1]; if (t) t.click(); return !!t;
         };
-        const a = click(new RegExp('^' + day + '\\s*NOV$', 'i'));
+        const a = click(new RegExp('^0?' + parseInt(day, 10) + '\\s*(NOV|DIC|DEC)$', 'i'));
         return a;
       }, [day, label]);
       if (!ok) continue;
@@ -141,10 +141,13 @@ function apply(draw, matches, now) {
       }
       if (!slot.a || !slot.b) return;
       const ka = bracketKey(slot.a), kb = bracketKey(slot.b);
-      const found = matches.find(m => {
+      const rank = m => (m.win[0] || m.win[1] || m.status === 'COMPLETADO') ? 3 : (m.status === 'EN VIVO' || m.status === 'EN CANCHA') ? 2 : 1;
+      const cands = matches.filter(m => {
         const x = teamKey(m.teams[0]), y = teamKey(m.teams[1]);
         return (x === ka && y === kb) || (x === kb && y === ka);
       });
+      // el mismo partido puede aparecer en varios días (aplazamientos): gana el estado más avanzado y, si empatan, el día más reciente
+      const found = cands.sort((p, q) => rank(q) - rank(p) || q.dayIdx - p.dayIdx)[0];
       if (!found) return;
       const flip = teamKey(found.teams[0]) !== ka;
       let score = scoreOf(found);
@@ -159,11 +162,10 @@ function apply(draw, matches, now) {
       let time = null;
       if (!w && !live) {
         if (found.status === 'COMIENZA PRONTO') time = 'Comienza pronto';
-        else if (found.turn > 0) time = `${found.turn + 1}º turno`;
         else if (found.startsAt) {
           const d = new Date(Math.round(found.startsAt.getTime() / 900000) * 900000);
-          time = d.toLocaleTimeString('es-MX', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Mexico_City' });
-        }
+          time = 'Desde las ' + d.toLocaleTimeString('es-MX', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Mexico_City' });
+        } else if (found.turn > 0) time = `${found.turn + 1}º turno`;
       } else if (live && !found.nums[0].length) time = found.status === 'EN CANCHA' ? 'En cancha' : null;
       set(slot, 'time', time);
     });
@@ -200,7 +202,7 @@ async function main() {
       if (!txt) continue;
       const ms = parse(txt, now);
       const perCourt = {};
-      for (const m of ms) { m.turn = perCourt[m.court] = (perCourt[m.court] ?? -1) + 1; }
+      for (const m of ms) { m.turn = perCourt[m.court] = (perCourt[m.court] ?? -1) + 1; m.dayIdx = DAYS.indexOf(day); }
       all.push(...ms);
     }
     console.log(`${g}: ${all.length} partidos leídos`);

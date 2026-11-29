@@ -42,6 +42,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           END=$(( $(date +%s) + 330*60 ))
           while [ "$(date +%s)" -lt "$END" ]; do
+            # trae siempre la versión más reciente del lector y de los datos
+            git fetch -q origin main && git reset -q --hard origin/main || true
             node scripts/scrape.mjs || echo "Falló la lectura, se reintenta en 5 minutos"
             git add data.json
             if ! git diff --cached --quiet; then
