@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:44:33-06:00",
+ "updated": "2026-11-29T20:50:30-06:00",
  "draws": {
   "m": {
    "status": "Semifinales · Domingo 29 nov",
@@ -331,7 +331,7 @@
    ]
   },
   "w": {
-   "status": "Semifinales en juego",
+   "status": "Semifinales · Domingo 29 nov",
    "rounds": [
     {
      "key": "r16",
@@ -473,8 +473,8 @@
        "a": "Sánchez / Ustero",
        "sa": 3,
        "court": "Estadio",
-       "live": true,
-       "score": "2-6 7-6 2-5"
+       "score": "2-6 7-6 3-6",
+       "time": "2º turno"
       }
      ]
     },
