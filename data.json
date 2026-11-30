@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:12:39-06:00",
+ "updated": "2026-11-30T01:18:36-06:00",
  "draws": {
   "m": {
    "status": "Semifinales · Domingo 29 nov",
@@ -335,7 +335,7 @@
    ]
   },
   "w": {
-   "status": "Semifinales · Domingo 29 nov",
+   "status": "Final · Lunes 30 nov",
    "rounds": [
     {
      "key": "r16",
@@ -469,7 +469,8 @@
        "a": "Brea / Triay",
        "sa": 1,
        "court": "Estadio",
-       "score": "2-6 2-6"
+       "score": "2-6 2-6",
+       "w": "b"
       },
       {
        "b": "Josemaría / González",
@@ -489,7 +490,11 @@
      "matches": [
       {
        "b": "Josemaría / González",
-       "sb": 2
+       "sb": 2,
+       "a": "Calvo / Fernández",
+       "sa": 4,
+       "court": "Estadio",
+       "time": "Desde las 18:00"
       }
      ]
     }
