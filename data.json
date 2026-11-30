@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:49:27-06:00",
+ "updated": "2026-11-29T23:55:24-06:00",
  "draws": {
   "m": {
    "status": "Semifinales · Domingo 29 nov",
@@ -469,7 +469,8 @@
        "a": "Brea / Triay",
        "sa": 1,
        "court": "Estadio",
-       "live": true
+       "live": true,
+       "score": "0-0"
       },
       {
        "b": "Josemaría / González",
