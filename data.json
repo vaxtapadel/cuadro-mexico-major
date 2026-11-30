@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T23:25:43-06:00",
+ "updated": "2026-11-29T23:31:40-06:00",
  "draws": {
   "m": {
-   "status": "Semifinales en juego",
+   "status": "Semifinales · Domingo 29 nov",
    "rounds": [
     {
      "key": "r16",
@@ -142,8 +142,8 @@
        "b": "Jofre / Esbrí",
        "sb": 12,
        "court": "Estadio",
-       "score": "6-3 6-7 2-5",
-       "live": true
+       "score": "6-3 6-7 2-6",
+       "w": "b"
       }
      ]
     },
@@ -152,7 +152,10 @@
      "name": "Final",
      "day": "Lunes 30 nov · desde las 18:00 (aplazada por lluvia)",
      "matches": [
-      {}
+      {
+       "b": "Jofre / Esbrí",
+       "sb": 12
+      }
      ]
     }
    ],
