@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:10:00-06:00",
+ "updated": "2026-11-29T18:03:52-06:00",
  "draws": {
   "m": {
    "status": "Semifinales · Domingo 29 nov",
@@ -134,7 +134,7 @@
        "a": "Tapia / Coello",
        "sa": 1,
        "court": "Estadio",
-       "time": "Desde las 18:00"
+       "time": "Comienza pronto"
       },
       {
        "a": "Libaak / Alfonso",
@@ -142,7 +142,7 @@
        "b": "Jofre / Esbrí",
        "sb": 12,
        "court": "Estadio",
-       "time": "Desde las 18:00"
+       "time": "Comienza pronto"
       }
      ]
     },
@@ -331,7 +331,7 @@
    ]
   },
   "w": {
-   "status": "Semifinales · Domingo 29 nov",
+   "status": "Semifinales en juego",
    "rounds": [
     {
      "key": "r16",
@@ -465,7 +465,7 @@
        "a": "Brea / Triay",
        "sa": 1,
        "court": "Estadio",
-       "time": "Desde las 18:00"
+       "time": "Comienza pronto"
       },
       {
        "b": "Josemaría / González",
@@ -473,7 +473,8 @@
        "a": "Sánchez / Ustero",
        "sa": 3,
        "court": "Estadio",
-       "time": "Desde las 18:00"
+       "time": "En cancha",
+       "live": true
       }
      ]
     },
