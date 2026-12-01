@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:52:52-06:00",
+ "updated": "2026-11-30T19:58:49-06:00",
  "draws": {
   "m": {
    "status": "Final · Lunes 30 nov",
@@ -340,7 +340,7 @@
    ]
   },
   "w": {
-   "status": "Final en juego",
+   "status": "Torneo terminado",
    "rounds": [
     {
      "key": "r16",
@@ -499,8 +499,8 @@
        "a": "Calvo / Fernández",
        "sa": 4,
        "court": "Estadio",
-       "score": "4-6 3-5",
-       "live": true
+       "score": "4-6 3-6",
+       "w": "b"
       }
      ]
     }
