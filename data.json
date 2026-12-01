@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T23:21:21-06:00",
+ "updated": "2026-11-30T23:27:18-06:00",
  "draws": {
   "m": {
-   "status": "Final en juego",
+   "status": "Torneo terminado",
    "rounds": [
     {
      "key": "r16",
@@ -159,8 +159,8 @@
        "a": "Tapia / Coello",
        "sa": 1,
        "court": "Estadio",
-       "live": true,
-       "score": "6-2 4-6 4-3"
+       "score": "6-2 4-6 6-3",
+       "w": "a"
       }
      ]
     }
