@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:53:44-06:00",
+ "updated": "2026-11-30T18:05:53-06:00",
  "draws": {
   "m": {
    "status": "Final · Lunes 30 nov",
@@ -159,7 +159,7 @@
        "a": "Tapia / Coello",
        "sa": 1,
        "court": "Estadio",
-       "time": "Desde las 18:00"
+       "time": "Comienza pronto"
       }
      ]
     }
@@ -498,8 +498,7 @@
        "sb": 2,
        "a": "Calvo / Fernández",
        "sa": 4,
-       "court": "Estadio",
-       "time": "Desde las 18:00"
+       "court": "Estadio"
       }
      ]
     }
